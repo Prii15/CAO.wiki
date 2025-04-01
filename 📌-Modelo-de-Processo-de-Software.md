@@ -80,13 +80,24 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 ## 6️⃣​ Protótipos
 
 * **Tela 1**
+<p align="center">
+  <img src="!![Image](https://github.com/user-attachments/assets/629f5f8f-1c6b-4664-b1e2-6368103cdf34)" alt="tela1">
+</p>
 
 * **Tela 2**
+<p align="center">
+  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela2">
+</p>
 
 * **Tela 3**
+<p align="center">
+  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela3">
+</p>
 
 * **Tela 4**
-
+<p align="center">
+  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela4">
+</p>
 ---
 
 📜 **Autores:**
