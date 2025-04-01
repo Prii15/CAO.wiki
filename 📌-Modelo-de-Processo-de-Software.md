@@ -77,27 +77,37 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 * **RN10**: O sistema deve seguir normas de acessibilidade para garantir a inclusão de usuários com deficiência visual.
 * **RN11**: O usuário pode personalizar a voz do robô, mas apenas entre as opções disponíveis no sistema.
 
-## 6️⃣​ Protótipos
+## 6️⃣ Protótipos da Interface
 
-* **Tela 1**
-<p align="center">
-  <img src="!![Image](https://github.com/user-attachments/assets/629f5f8f-1c6b-4664-b1e2-6368103cdf34)" alt="tela1">
-</p>
+Para o desenvolvimento da interface do sistema C.A.O., foram criados protótipos de alta fidelidade que ilustram as principais funcionalidades e a experiência do usuário.
 
-* **Tela 2**
-<p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/f620ca49-1ebd-428d-bccd-94f6ab12b3cb)" alt="tela2">
-</p>
+### 🗺️ Visualização de Mapa no Robô
+![Visualização de Mapa](https://github.com/user-attachments/assets/49c9ca09-12d7-4cae-b8c1-7cbf346df97a)
 
-* **Tela 3**
-<p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/231da310-6982-4025-80ef-e7b0f7ccc7db)" alt="tela3">
-</p>
+### 🎯 Seleção de Destino no Robô
+![Seleção de Destino](https://github.com/user-attachments/assets/6dd0315a-f394-46b0-9b51-0632565a1f79)
+**Mapa da faculdade; indica o local atual (em vermelho) e os destinos possíveis de serem selecionados na lateral. Existe o botão para comando de voz. Existe o botão para personalização de voz.
+Ao selecionar o destino, mostra o local de chegada dentro do Centro Universitário FEI através da trajetória em vermelho.
+Além disso, indica todos os robôs guias disponíveis representados pelo ícone de celular azul.
 
-* **Tela 4**
-<p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/a78b74d3-7661-448e-b03d-63302a26a25a)" alt="tela4">
-</p>
+### 🔊 Personalização de Voz no Robô
+![Personalização de Voz](https://github.com/user-attachments/assets/137a8d43-4941-43cb-92b2-9f9ec94893fb))
+*Interface para personalização das características de voz do robô, com opções de timbre, velocidade e estilo.*
+
+*Ao selecionar a personalização de voz, abre a tela para a seleção de voz do aplicativo que irá guiar o aluno e estudante, onde mostra as opções disponíveis. Ao clicar em salvar configurações, a voz selecionada será utilizada.
+
+### 🖥️ Tela de Login no aplicativo
+![Tela de Login](https://github.com/user-attachments/assets/a9279028-3215-4338-9274-33d6a9a932fc)
+*Tela inicial do sistema, com opções de login para alunos e funcionários cadastrados no sistema acadêmico.*
+
+*Login para acompanhamento remoto dos robôs e trajetórias pelos estudantes e funcionários. É necessário Login e Senha da faculdade, onde ambos podem ser escritos ou preenchidos por reconhecimento de voz.
+
+### ⚙️ Painel de Administração no aplicativo
+![Painel de Administração](https://github.com/user-attachments/assets/48503218-b95d-451f-a7c1-38caa44edf65)
+*Interface de mapa mostrando a localização de robôs disponíveis e pontos de interesse no campus.*
+
+*Status de todos os robôs atuantes no Centro Universitário FEI, podendo ser “Disponível para uso no prédio X” ou ”Em movimento ao destino”.
+
 ---
 
 📜 **Autores:**
@@ -107,4 +117,4 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 
 **Revisão:** Gabriela Barbarán
 
-📅 **Data de Revisão:** **/**/2025
+📅 **Data de Revisão:** 01/04/2025
