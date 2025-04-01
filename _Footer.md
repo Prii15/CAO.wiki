@@ -41,4 +41,4 @@ A tecnologia é escalável e pode ser adaptada para diferentes instituições e 
 - **Gustavo Rodrigues Santos**  
 - **Revisão:** Gabriela Barbarán  
 
-📅 **Data de Revisão:** 18/02/2024  
+📅 **Data de Revisão:** */*/2024  
