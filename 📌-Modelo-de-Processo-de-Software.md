@@ -82,10 +82,10 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 Para o desenvolvimento da interface do sistema C.A.O., foram criados protótipos de alta fidelidade que ilustram as principais funcionalidades e a experiência do usuário.
 
 ### 🗺️ Visualização de Mapa no Robô
-![Visualização de Mapa](https://github.com/user-attachments/assets/49c9ca09-12d7-4cae-b8c1-7cbf346df97a)
+![Visualização de Mapa](https://github.com/user-attachments/assets/4d00b8cd-5d8b-4723-b7bf-aa91b1de1a2e)
 
 ### 🎯 Seleção de Destino no Robô
-![Seleção de Destino](https://github.com/user-attachments/assets/6dd0315a-f394-46b0-9b51-0632565a1f79)
+![Seleção de Destino](https://github.com/user-attachments/assets/ad8e0e0d-bd97-43a7-8f18-3ee22f9ebd4c)
 * Mapa da faculdade; indica o local atual (em vermelho) e os destinos possíveis de serem selecionados na lateral. Existe o botão para comando de voz. Existe o botão para personalização de voz.
 Ao selecionar o destino, mostra o local de chegada dentro do Centro Universitário FEI através da trajetória em vermelho.
 Além disso, indica todos os robôs guias disponíveis representados pelo ícone de celular azul.
@@ -96,7 +96,7 @@ Além disso, indica todos os robôs guias disponíveis representados pelo ícone
 * Ao selecionar a personalização de voz, abre a tela para a seleção de voz do aplicativo que irá guiar o aluno e estudante, onde mostra as opções disponíveis. Ao clicar em salvar configurações, a voz selecionada será utilizada.
 
 ### 🖥️ Tela de Login no aplicativo
-![Tela de Login](https://github.com/user-attachments/assets/a9279028-3215-4338-9274-33d6a9a932fc)
+![Tela de Login](https://github.com/user-attachments/assets/07ed4808-45fd-4b98-bd12-4d5224068d34)
 
 * Login para acompanhamento remoto dos robôs e trajetórias pelos estudantes e funcionários. É necessário Login e Senha da faculdade, onde ambos podem ser escritos ou preenchidos por reconhecimento de voz.
 
