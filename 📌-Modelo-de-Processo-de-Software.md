@@ -86,17 +86,17 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 
 * **Tela 2**
 <p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela2">
+  <img src="![Image](https://github.com/user-attachments/assets/f620ca49-1ebd-428d-bccd-94f6ab12b3cb)" alt="tela2">
 </p>
 
 * **Tela 3**
 <p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela3">
+  <img src="![Image](https://github.com/user-attachments/assets/231da310-6982-4025-80ef-e7b0f7ccc7db)" alt="tela3">
 </p>
 
 * **Tela 4**
 <p align="center">
-  <img src="![Image](https://github.com/user-attachments/assets/5ad4dd34-531d-4a94-a909-34af8bd27aef)" alt="tela4">
+  <img src="![Image](https://github.com/user-attachments/assets/a78b74d3-7661-448e-b03d-63302a26a25a)" alt="tela4">
 </p>
 ---
 
