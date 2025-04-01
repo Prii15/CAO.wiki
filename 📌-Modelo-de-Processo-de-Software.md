@@ -86,27 +86,24 @@ Para o desenvolvimento da interface do sistema C.A.O., foram criados protótipos
 
 ### 🎯 Seleção de Destino no Robô
 ![Seleção de Destino](https://github.com/user-attachments/assets/6dd0315a-f394-46b0-9b51-0632565a1f79)
-**Mapa da faculdade; indica o local atual (em vermelho) e os destinos possíveis de serem selecionados na lateral. Existe o botão para comando de voz. Existe o botão para personalização de voz.
+* Mapa da faculdade; indica o local atual (em vermelho) e os destinos possíveis de serem selecionados na lateral. Existe o botão para comando de voz. Existe o botão para personalização de voz.
 Ao selecionar o destino, mostra o local de chegada dentro do Centro Universitário FEI através da trajetória em vermelho.
 Além disso, indica todos os robôs guias disponíveis representados pelo ícone de celular azul.
 
 ### 🔊 Personalização de Voz no Robô
 ![Personalização de Voz](https://github.com/user-attachments/assets/137a8d43-4941-43cb-92b2-9f9ec94893fb))
-*Interface para personalização das características de voz do robô, com opções de timbre, velocidade e estilo.*
 
-*Ao selecionar a personalização de voz, abre a tela para a seleção de voz do aplicativo que irá guiar o aluno e estudante, onde mostra as opções disponíveis. Ao clicar em salvar configurações, a voz selecionada será utilizada.
+* Ao selecionar a personalização de voz, abre a tela para a seleção de voz do aplicativo que irá guiar o aluno e estudante, onde mostra as opções disponíveis. Ao clicar em salvar configurações, a voz selecionada será utilizada.
 
 ### 🖥️ Tela de Login no aplicativo
 ![Tela de Login](https://github.com/user-attachments/assets/a9279028-3215-4338-9274-33d6a9a932fc)
-*Tela inicial do sistema, com opções de login para alunos e funcionários cadastrados no sistema acadêmico.*
 
-*Login para acompanhamento remoto dos robôs e trajetórias pelos estudantes e funcionários. É necessário Login e Senha da faculdade, onde ambos podem ser escritos ou preenchidos por reconhecimento de voz.
+* Login para acompanhamento remoto dos robôs e trajetórias pelos estudantes e funcionários. É necessário Login e Senha da faculdade, onde ambos podem ser escritos ou preenchidos por reconhecimento de voz.
 
 ### ⚙️ Painel de Administração no aplicativo
 ![Painel de Administração](https://github.com/user-attachments/assets/48503218-b95d-451f-a7c1-38caa44edf65)
-*Interface de mapa mostrando a localização de robôs disponíveis e pontos de interesse no campus.*
 
-*Status de todos os robôs atuantes no Centro Universitário FEI, podendo ser “Disponível para uso no prédio X” ou ”Em movimento ao destino”.
+* Status de todos os robôs atuantes no Centro Universitário FEI, podendo ser “Disponível para uso no prédio X” ou ”Em movimento ao destino”.
 
 ---
 
