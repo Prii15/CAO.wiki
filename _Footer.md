@@ -38,6 +38,7 @@ A tecnologia é escalável e pode ser adaptada para diferentes instituições e 
 ## 📜 Autores  
 - **Priscila Cunha Vazquez**  
 - **Matheus Kenji Koga Dieguez**  
+- **Gustavo Rodrigues Santos**  
 - **Revisão:** Gabriela Barbarán  
 
 📅 **Data de Revisão:** 18/02/2024  
