@@ -43,7 +43,7 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 
 ### 🔧 4.1 Requisitos Funcionais
 
-* **RF1**: O sistema deve possuir uma tela de login para usuários (alunos e funcionários) para acompanhamento remoto.
+* **RF1**: O aplicativo deve possuir uma tela de login para usuários (alunos e funcionários) para acompanhamento remoto.
 * **RF2**: O sistema deve permitir que o usuário selecione um destino dentro do campus e guia-lo.
 * **RF3**: O sistema deve fornecer orientação por voz para guiar o usuário durante o trajeto.
 * **RF4**: O sistema deve oferecer opções de personalização de voz para interação com o usuário.
@@ -79,7 +79,7 @@ Essa abordagem permite coletar requisitos mais precisos e alinhados com a experi
 
 ## 6️⃣ Protótipos da Interface
 
-Para o desenvolvimento da interface do sistema C.A.O., foram criados protótipos de alta fidelidade que ilustram as principais funcionalidades e a experiência do usuário.
+Para o desenvolvimento da interface do sistema C.A.O., foram criados protótipos de alta fidelidade que ilustram as principais funcionalidades e a experiência do usuário. Por ser um robô, existem as telas de software que são embarcadas nele. Porém, para melhor acompanhamento e monitoramento dos locais onde os robôs estão presentes, existe um aplicativo, que possui telas próprias.
 
 ### 🗺️ Visualização de Mapa no Robô
 ![Visualização de Mapa](https://github.com/user-attachments/assets/4d00b8cd-5d8b-4723-b7bf-aa91b1de1a2e)
