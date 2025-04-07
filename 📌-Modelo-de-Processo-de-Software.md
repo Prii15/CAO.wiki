@@ -105,6 +105,76 @@ Além disso, indica todos os robôs guias disponíveis representados pelo ícone
 
 * Status de todos os robôs atuantes no Centro Universitário FEI, podendo ser “Disponível para uso no prédio X” ou ”Em movimento ao destino”.
 
+## 7️⃣ Histórias de Usuário
+
+As histórias de usuário a seguir descrevem as principais funcionalidades do sistema C.A.O. do ponto de vista dos usuários, seguindo o formato "Como [papel], eu quero [funcionalidade] para que [benefício]".
+
+### 📱 História de Usuário para RF1: Seleção de Destino
+
+**Como** usuário, **eu quero** selecionar um destino dentro do campus, **para que** o robô possa me guiar até lá.
+
+**Cenário: Selecionar um destino válido**
+- **Dado que** o usuário está na interface do sistema
+- **E** há destinos cadastrados no campus
+- **Quando** ele selecionar um destino disponível
+- **E** confirmar a seleção
+- **Então** o sistema deve registrar a escolha e confirmar o destino
+
+### 🔊 História de Usuário para RF3: Orientação por Voz
+
+**Como** usuário, **eu quero** receber instruções por voz, **para que** eu possa me guiar sem precisar olhar para uma tela.
+
+**Cenário: Fornecer instruções por voz durante a navegação**
+- **Dado que** o robô iniciou a navegação para o destino selecionado
+- **E** o usuário está seguindo o caminho indicado
+- **Quando** o sistema processar a rota
+- **E** identificar uma mudança de direção necessária
+- **Então** ele deve fornecer comandos de voz indicando a nova direção
+
+### 🎙️ História de Usuário para RF4: Personalização de Voz
+
+**Como** usuário, **eu quero** poder personalizar a voz do assistente, **para que** a interação fique mais agradável para mim.
+
+**Cenário: Alterar a voz do assistente**
+- **Dado que** o usuário está na interface de configurações de personalização
+- **E** há diferentes vozes disponíveis
+- **Quando** ele selecionar uma nova voz
+- **E** confirmar a escolha
+- **Então** o sistema deve salvar a nova configuração e utilizar essa voz nas instruções futuras
+
+### 🗺️ História de Usuário para RF5: Exibição do Mapa de Robôs Disponíveis
+
+**Como** usuário, **eu quero** visualizar um mapa com a localização dos robôs disponíveis, **para** saber onde encontrá-los.
+
+**Cenário: Exibir o mapa dos robôs disponíveis**
+- **Dado que** o usuário está na interface do sistema
+- **E** há robôs operando no campus
+- **Quando** ele solicitar a exibição do mapa
+- **E** houver dados disponíveis
+- **Então** o sistema deve exibir um mapa com a localização dos robôs em tempo real
+
+### 🔋 História de Usuário para RF6: Monitoramento da Bateria do Robô
+
+**Como** usuário, **eu quero** ser avisado quando a bateria do robô estiver baixa, **para** evitar que ele pare de funcionar inesperadamente.
+
+**Cenário: Alerta de bateria baixa**
+- **Dado que** o robô está operando normalmente
+- **E** o nível de bateria está sendo monitorado
+- **Quando** o sistema detectar que a bateria atingiu um nível crítico
+- **E** o robô ainda estiver em uso
+- **Então** ele deve emitir um alerta informando ao usuário sobre a necessidade de recarga
+
+### 🔐 História de Usuário para RF1: Login de Usuário
+
+**Como** aluno ou funcionário, **eu quero** poder fazer login no aplicativo, **para** acompanhar remotamente os robôs disponíveis.
+
+**Cenário: Login bem-sucedido**
+- **Dado que** o usuário possui credenciais válidas no sistema acadêmico
+- **E** está na tela de login do aplicativo
+- **Quando** inserir suas credenciais corretamente
+- **E** clicar no botão de login
+- **Então** o sistema deve autenticar o usuário e conceder acesso às funcionalidades do aplicativo
+
 ---
 
 📜 **Autores:**
