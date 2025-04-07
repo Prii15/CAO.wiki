@@ -164,17 +164,6 @@ As histórias de usuário a seguir descrevem as principais funcionalidades do si
 - **E** o robô ainda estiver em uso
 - **Então** ele deve emitir um alerta informando ao usuário sobre a necessidade de recarga
 
-### 🔐 História de Usuário para RF1: Login de Usuário
-
-**Como** aluno ou funcionário, **eu quero** poder fazer login no aplicativo, **para** acompanhar remotamente os robôs disponíveis.
-
-**Cenário: Login bem-sucedido**
-- **Dado que** o usuário possui credenciais válidas no sistema acadêmico
-- **E** está na tela de login do aplicativo
-- **Quando** inserir suas credenciais corretamente
-- **E** clicar no botão de login
-- **Então** o sistema deve autenticar o usuário e conceder acesso às funcionalidades do aplicativo
-
 ---
 
 📜 **Autores:**
