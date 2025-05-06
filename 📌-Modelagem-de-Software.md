@@ -10,7 +10,6 @@ Este diagrama mostra **como os usuários interagem com o sistema**, destacando a
 
 👤 **Usuário Aplicativo**  
 - Realiza login 🔐  
-- Acompanha a localização dos robôs 📍  
 - Verifica o status dos robôs ⚙️
 
 🤖 **Usuário Robô**  
