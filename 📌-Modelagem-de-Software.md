@@ -6,37 +6,20 @@ A modelagem de software é uma etapa essencial no desenvolvimento de sistemas, p
 
 ### 🧩 Diagrama de Casos de Uso
 
-Este diagrama mostra **como os usuários interagem com o sistema**, destacando as funcionalidades disponíveis para dois perfis principais:
+Representa como os atores (usuários e robô) interagem com o sistema.
 
 👤 **Usuário Aplicativo**  
-- Realiza login 🔐  
-- Verifica o status dos robôs ⚙️
-
 🤖 **Usuário Robô**  
-- Seleciona o destino 📌  
-- Solicita troca do modelo de voz 🔊  
-- Confirma chegada ao destino ✅
-
-🔽 Veja o diagrama:
+🔒 Login, 🔄 Troca de voz, 📍 Localização, ✅ Confirmação de destino.
 
 ![Casos de Uso](https://github.com/user-attachments/assets/0420eaa5-2467-45aa-8099-cd7c3686e26c)
-
 ---
 
 ### 🧱 Diagrama de Classes
 
-O diagrama de classes detalha a **estrutura lógica do sistema**, incluindo entidades como `Conta`, `Robô`, `Sensores`, `Trajetória` e `Troca de Voz`. Ele exibe os atributos principais e os relacionamentos entre essas classes.
+Mostra a estrutura lógica e os relacionamentos entre as classes principais do sistema.
 
-🔍 Destaques:
-- A classe `Conta` armazena dados do usuário como RA, e-mail e senha.
-- A classe `Robô` recebe informações dos sensores e calcula a trajetória.
-- `Trajetória` define o ponto de partida e o destino.
-- `Sensores` informam localização, velocidade e nível de bateria do robô.
-- A classe `Troca de Voz` permite alternar entre diferentes modelos de fala.
-
-🧠 Este diagrama orienta a implementação de forma clara e modular.
-
-🔽 Veja o diagrama:
+- `Conta`, `Robô`, `Sensores`, `Trajetória`, `Troca de Voz`.
 
 ![Diagrama de Classes](https://github.com/user-attachments/assets/520f4ab9-db43-45fd-89d4-dee93708db9f)
 
@@ -44,19 +27,25 @@ O diagrama de classes detalha a **estrutura lógica do sistema**, incluindo enti
 
 ### 🌐 Diagrama de Contexto
 
-O diagrama de contexto oferece uma **visão macro do sistema**, mostrando como os elementos se conectam e se comunicam entre si.
+Visão geral do sistema e suas interações com os atores e componentes externos.
 
-📌 Componentes principais:
-- **Sistema Central**: Responsável por integrar e processar as informações.
-- **Aplicativo**: Interface com o usuário para login, status e localização dos robôs.
-- **Sensores**: Enviam dados como posição, bateria e velocidade.
-- **Display do Robô**: Mostra informações relevantes e recebe comandos como destino e troca de voz.
-
-🔄 Este diagrama evidencia a troca de informações entre os componentes para garantir a funcionalidade e acessibilidade do sistema.
-
-🔽 Veja o diagrama:
+📡 Comunicação entre:
+- Sistema central
+- Sensores
+- Aplicativo do usuário
+- Robô
 
 ![Diagrama de Contexto](https://github.com/user-attachments/assets/4fafbc58-1e71-475d-9143-4f8e77f19964)
 
+---
 
+### 🛰️ Casos de Uso
+![Image](https://github.com/user-attachments/assets/8e697a97-e00d-4765-b988-c4b37a32dfd0)
+![Image](https://github.com/user-attachments/assets/fae41380-763b-4b3e-9ef2-e8d8dc1ee345)
+![Image](https://github.com/user-attachments/assets/1cab3fa2-8b9e-4a0e-b925-39991e504ae5)
+![Image](https://github.com/user-attachments/assets/597e9f97-9b72-4f32-aaf5-7d378e7bf153)
+![Image](https://github.com/user-attachments/assets/2b6eb583-1599-4a76-962d-6bac22cd80fa)
+
+### 🛰️ Classe de domínio
+![Image](https://github.com/user-attachments/assets/dccbc8a6-d757-4212-b37c-ef7e103531b9)
 
