@@ -1,19 +1,19 @@
 ## 📚 Navegação
 
-### 1️⃣ 📌 Modelagem dos Processos de Negócio
-- [🔹 Processo 1: Seleção de Destino](#-processo-1-seleção-de-destino)
-  - [🛠️ Fluxo do Processo](#-fluxo-do-processo)
-  - [📋 Detalhamento das Tarefas](#-detalhamento-das-tarefas)
-- [🔹 Processo 2: Visualização do Mapa](#-processo-2-visualização-do-mapa)
-  - [🛠️ Fluxo do Processo](#-fluxo-do-processo-1)
-  - [📋 Detalhamento das Tarefas](#-detalhamento-das-tarefas-1)
-- [🔹 Processo 3: Seleção de Voz](#-processo-3-seleção-de-voz)
-  - [🛠️ Fluxo do Processo](#-fluxo-do-processo-2)
-  - [📋 Detalhamento das Tarefas](#-detalhamento-das-tarefas-2)
+### 1️⃣ 📌 Modelagem dos Processos de Negócio (https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-dos-Processos-de-Neg%C3%B3cio)
+- [🔹 Processo 1: Seleção de Destino]
+  - [🛠️ Fluxo do Processo]
+  - [📋 Detalhamento das Tarefas]
+- [🔹 Processo 2: Visualização do Mapa]
+  - [🛠️ Fluxo do Processo]
+  - [📋 Detalhamento das Tarefas]
+- [🔹 Processo 3: Seleção de Voz]
+  - [🛠️ Fluxo do Processo]
+  - [📋 Detalhamento das Tarefas]
 
 ---
 
-### 2️⃣ 📌 Modelo de Processo de Software
+### 2️⃣ 📌 Modelo de Processo de Software (https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelo-de-Processo-de-Software)
 - [✅ Modelo Escolhido: Scrum](#-modelo-escolhido-scrum)
 - [👥 Stakeholders do Software](#-stakeholders-do-software)
 - [📊 Técnica de Coleta de Requisitos](#-técnica-de-coleta-de-requisitos)
@@ -38,7 +38,7 @@
 
 ---
 
-### 3️⃣ 📌 Modelagem de Software
+### 3️⃣ 📌 Modelagem de Software (https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-de-Software)
 - [🧩 Diagrama de Casos de Uso](#-diagrama-de-casos-de-uso)
 - [🧱 Diagrama de Classes](#-diagrama-de-classes)
 - [🌐 Diagrama de Contexto](#-diagrama-de-contexto)
