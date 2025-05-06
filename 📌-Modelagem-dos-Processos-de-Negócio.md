@@ -103,6 +103,3 @@ Esta página detalha os processos de negócio do **C.A.O. (Companheiro Autônomo
 
 ---
 
-📅 **Última Atualização:** 18/02/2024  
-✍ **Autores:** Priscila Cunha Vazquez, Matheus Kenji Koga Dieguez  
-👀 **Revisão:** Gabriela Barbarán  
