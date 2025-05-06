@@ -166,11 +166,3 @@ As histórias de usuário a seguir descrevem as principais funcionalidades do si
 
 ---
 
-📜 **Autores:**
-* **Priscila Cunha Vazquez**
-* **Matheus Kenji Koga Dieguez**
-* **Gustavo Rodrigues Santos**
-
-**Revisão:** Gabriela Barbarán
-
-📅 **Data de Revisão:** */*/2025
