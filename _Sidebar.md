@@ -1,6 +1,7 @@
-## 📚 Navegação
+# 📚 Navegação
+## 🏠 [Home](https://github.com/Prii15/CAO/wiki)
 
-### 1️⃣ 📌 [Modelagem dos Processos de Negócio](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-dos-Processos-de-Neg%C3%B3cio)
+## 1️⃣ 📌 [Modelagem dos Processos de Negócio](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-dos-Processos-de-Neg%C3%B3cio)
 - [🔹 Processo 1: Seleção de Destino]
   - [🛠️ Fluxo do Processo]
   - [📋 Detalhamento das Tarefas]
@@ -13,7 +14,7 @@
 
 ---
 
-### 2️⃣ 📌 [Modelo de Processo de Software](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelo-de-Processo-de-Software)
+## 2️⃣ 📌 [Modelo de Processo de Software](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelo-de-Processo-de-Software)
 - [✅ Modelo Escolhido: Scrum]
 - [👥 Stakeholders do Software]
 - [📊 Técnica de Coleta de Requisitos]
@@ -22,14 +23,14 @@
   - [🛠️ Requisitos Não Funcionais]
 - [📏 Regras de Negócio]
 
-## 🧪 Protótipos da Interface
+# 🧪 Protótipos da Interface
 - [🗺️ Visualização de Mapa no Robô]
 - [🎯 Seleção de Destino no Robô]
 - [🔊 Personalização de Voz no Robô]
 - [🖥️ Tela de Login no Aplicativo]
 - [⚙️ Painel de Administração no Aplicativo]
 
-## 📖 Histórias de Usuário
+# 📖 Histórias de Usuário
 - [📱 RF1: Seleção de Destino]
 - [🔊 RF3: Orientação por Voz]
 - [🎙️ RF4: Personalização de Voz]
@@ -38,7 +39,7 @@
 
 ---
 
-### 3️⃣ 📌 [Modelagem de Software](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-de-Software)
+## 3️⃣ 📌 [Modelagem de Software](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-de-Software)
 - [🧩 Diagrama de Casos de Uso]
 - [🧱 Diagrama de Classes]
 - [🌐 Diagrama de Contexto]
