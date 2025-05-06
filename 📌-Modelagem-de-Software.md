@@ -1,39 +1,63 @@
 ## 📌 Modelagem de Software
 
-A modelagem de software deste projeto foi elaborada com foco na interação entre o **usuário do aplicativo**, o **usuário robô** e os principais componentes do sistema. O objetivo é garantir acessibilidade, eficiência e confiabilidade no uso do sistema de cão-guia robótico para pessoas com deficiência visual.
+A modelagem de software é uma etapa essencial no desenvolvimento de sistemas, pois permite planejar, estruturar e visualizar como os componentes do projeto irão interagir. A seguir, apresentamos os principais diagramas desenvolvidos para o **Sistema de Cão-Guia para Pessoas com Deficiência Visual** 🦮🧑‍🦯📱🤖.
 
 ---
 
-### 👨‍🔧 Diagrama de Casos de Uso
+### 🧩 Diagrama de Casos de Uso
 
-O diagrama de casos de uso mostra as principais funcionalidades acessadas tanto pelo usuário do aplicativo quanto pelo usuário robô.
+Este diagrama mostra **como os usuários interagem com o sistema**, destacando as funcionalidades disponíveis para dois perfis principais:
 
-![Casos de Uso](./WhatsApp%20Image%202025-05-06%20at%2019.29.57.jpeg)
+👤 **Usuário Aplicativo**  
+- Realiza login 🔐  
+- Acompanha a localização dos robôs 📍  
+- Verifica o status dos robôs ⚙️
 
-- **Usuário Aplicativo**: realiza login, acompanha a localização e o status dos robôs.
-- **Usuário Robô**: seleciona o destino, confirma chegada e solicita troca de modelo de voz.
+🤖 **Usuário Robô**  
+- Seleciona o destino 📌  
+- Solicita troca do modelo de voz 🔊  
+- Confirma chegada ao destino ✅
 
----
+🔽 Veja o diagrama:
 
-### 🛠️ Diagrama de Classes
-
-O diagrama de classes detalha a estrutura das principais entidades do sistema e como elas se relacionam.
-
-![Diagrama de Classes](./WhatsApp%20Image%202025-05-06%20at%2019.30.44.jpeg)
-
-- **Conta**: contém dados do usuário e acompanha os robôs.
-- **Robô**: centraliza o status e se comunica com sensores, voz e trajetória.
-- **Sensores**: fornecem informações como localização, velocidade e nível da bateria.
-- **Troca de Voz** e **Trajetória**: são funcionalidades auxiliares diretamente ligadas ao robô.
+![Casos de Uso](https://github.com/user-attachments/assets/20ac2912-3f7c-4abd-9ff3-c184f708ae87)
 
 ---
 
-### 🤖 Diagrama de Contexto
+### 🧱 Diagrama de Classes
 
-O diagrama de contexto apresenta uma visão geral do sistema, destacando a troca de informações entre os componentes principais.
+O diagrama de classes detalha a **estrutura lógica do sistema**, incluindo entidades como `Conta`, `Robô`, `Sensores`, `Trajetória` e `Troca de Voz`. Ele exibe os atributos principais e os relacionamentos entre essas classes.
 
-![Diagrama de Contexto](./WhatsApp%20Image%202025-05-06%20at%2019.30.34.jpeg)
+🔍 Destaques:
+- A classe `Conta` armazena dados do usuário como RA, e-mail e senha.
+- A classe `Robô` recebe informações dos sensores e calcula a trajetória.
+- `Trajetória` define o ponto de partida e o destino.
+- `Sensores` informam localização, velocidade e nível de bateria do robô.
+- A classe `Troca de Voz` permite alternar entre diferentes modelos de fala.
 
-- O **Aplicativo** interage com o sistema fornecendo login, além de acompanhar localização e status dos robôs.
-- O **Display do Robô** permite seleção de destino, voz, e fornece informações sobre localização, trajetória e bateria.
-- Os **Sensores** enviam dados essenciais para o funcionamento contínuo e autônomo do robô.
+🧠 Este diagrama orienta a implementação de forma clara e modular.
+
+🔽 Veja o diagrama:
+
+![Diagrama de Classes](https://github.com/user-attachments/assets/520f4ab9-db43-45fd-89d4-dee93708db9f)
+
+---
+
+### 🌐 Diagrama de Contexto
+
+O diagrama de contexto oferece uma **visão macro do sistema**, mostrando como os elementos se conectam e se comunicam entre si.
+
+📌 Componentes principais:
+- **Sistema Central**: Responsável por integrar e processar as informações.
+- **Aplicativo**: Interface com o usuário para login, status e localização dos robôs.
+- **Sensores**: Enviam dados como posição, bateria e velocidade.
+- **Display do Robô**: Mostra informações relevantes e recebe comandos como destino e troca de voz.
+
+🔄 Este diagrama evidencia a troca de informações entre os componentes para garantir a funcionalidade e acessibilidade do sistema.
+
+🔽 Veja o diagrama:
+
+![Diagrama de Contexto](https://github.com/user-attachments/assets/4fafbc58-1e71-475d-9143-4f8e77f19964)
+
+
+
