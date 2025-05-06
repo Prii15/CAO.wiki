@@ -1,5 +1,13 @@
 # 📚 Navegação
 ## 🏠 [Home](https://github.com/Prii15/CAO/wiki)
+  - [📌 Visão Geral]
+  - [🎯 Objetivo]
+  - [🏆 Vantagens do Sistema]
+  - [📌 Público-Alvo]
+  - [🔧 Principais Funcionalidades]
+  - [🚀 Viabilidade e Expansão]
+  - [📜 Autores]
+
 
 ## 1️⃣ 📌 [Modelagem dos Processos de Negócio](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-dos-Processos-de-Neg%C3%B3cio)
 - [🔹 Processo 1: Seleção de Destino]
