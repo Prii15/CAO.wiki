@@ -20,7 +20,7 @@ Este diagrama mostra **como os usuários interagem com o sistema**, destacando a
 
 🔽 Veja o diagrama:
 
-![Casos de Uso](https://github.com/user-attachments/assets/20ac2912-3f7c-4abd-9ff3-c184f708ae87)
+![Casos de Uso](https://github.com/user-attachments/assets/bc2634ce-c1f3-4cca-b62d-e19b47a4953a))
 
 ---
 
