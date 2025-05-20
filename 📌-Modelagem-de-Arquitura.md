@@ -40,6 +40,16 @@ O sistema C.A.O. é composto por **dois grandes módulos interligados**:
 - 📲 **Aplicativo móvel** – Responsável pela interação com o usuário  
 - 🧠 **Sistema embarcado (robô)** – Responsável pela movimentação e percepção do ambiente
 
+### 🖼️ Diagramas Arquiteturais
+
+#### 🤖 Sistema Embarcado – Filtro e Duto
+
+![Image](https://github.com/user-attachments/assets/60d83d07-d4d3-4ac4-a52c-e1548932ac4d)
+
+#### 📱 Aplicativo Móvel – Quatro Camadas
+
+![Image](https://github.com/user-attachments/assets/167e9914-d58a-4f72-8504-841d349f413b)
+
 ---
 
 ### 🔁 Relacionamento entre os Sistemas
