@@ -51,3 +51,10 @@
 - [🧩 Diagrama de Casos de Uso]
 - [🧱 Diagrama de Classes]
 - [🌐 Diagrama de Contexto]
+
+## 4️⃣ 📌 [Modelagem de Arquitura](https://github.com/Prii15/CAO/wiki/%F0%9F%93%8C-Modelagem-de-Arquitura)
+- [🥅 Objetivo]
+- [👷🏻‍♀️ Escolha de padrões arquiteturais]
+- [🧱 Projeto de Arquitetura]
+- [🌐 Requisitos não funcionais]
+
